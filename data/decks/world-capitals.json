@@ -1,0 +1,13 @@
+{
+  "topic": "World Capitals",
+  "cards": [
+    { "id": "c001", "question": "What is the capital of France?", "choices": ["Lyon", "Paris", "Marseille", "Nice"], "correctIndex": 1 },
+    { "id": "c002", "question": "What is the capital of Japan?", "choices": ["Osaka", "Kyoto", "Tokyo", "Nagoya"], "correctIndex": 2 },
+    { "id": "c003", "question": "What is the capital of Australia?", "choices": ["Sydney", "Melbourne", "Perth", "Canberra"], "correctIndex": 3 },
+    { "id": "c004", "question": "What is the capital of Canada?", "choices": ["Toronto", "Vancouver", "Ottawa", "Montreal"], "correctIndex": 2 },
+    { "id": "c005", "question": "What is the capital of Egypt?", "choices": ["Cairo", "Alexandria", "Giza", "Luxor"], "correctIndex": 0 },
+    { "id": "c006", "question": "What is the capital of Brazil?", "choices": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"], "correctIndex": 2 },
+    { "id": "c007", "question": "What is the capital of South Korea?", "choices": ["Busan", "Seoul", "Incheon", "Daegu"], "correctIndex": 1 },
+    { "id": "c008", "question": "What is the capital of Kenya?", "choices": ["Mombasa", "Kisumu", "Nairobi", "Nakuru"], "correctIndex": 2 }
+  ]
+}

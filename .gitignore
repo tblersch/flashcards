@@ -1,0 +1,12 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+*.log
+
+# Generated at runtime on the workstation — run history and results grow
+# indefinitely and are specific to that machine, so they aren't versioned.
+# Deck definitions (data/decks/) ARE versioned, since those are authored content.
+data/results/*
+data/index/*
+!data/results/.gitkeep
+!data/index/.gitkeep
